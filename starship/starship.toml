@@ -32,6 +32,7 @@ truncation_symbol = "…/"
 "Downloads" = " "
 "Music" = " "
 "Pictures" = " "
+"Videos" = "󱜅 "
 
 [git_branch]
 symbol = ""
